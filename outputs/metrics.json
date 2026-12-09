@@ -1,0 +1,228 @@
+{
+  "dataset": {
+    "name": "IBM HR Analytics Employee Attrition & Performance",
+    "rows": 1470,
+    "columns": 35,
+    "dropped_constant_columns": [
+      "EmployeeCount",
+      "Over18",
+      "StandardHours"
+    ],
+    "source": "https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset",
+    "copy": "https://raw.githubusercontent.com/IBM/employee-attrition-aif360/master/data/emp_attrition.csv",
+    "licence": "ODbL (database) + DbCL (contents), per the IBM repository README"
+  },
+  "overall": {
+    "employees": 1470,
+    "leavers": 237,
+    "rate_pct": 16.1
+  },
+  "by_department": [
+    {
+      "group": "Sales",
+      "employees": 446,
+      "leavers": 92,
+      "rate_pct": 20.6
+    },
+    {
+      "group": "Human Resources",
+      "employees": 63,
+      "leavers": 12,
+      "rate_pct": 19.0
+    },
+    {
+      "group": "Research & Development",
+      "employees": 961,
+      "leavers": 133,
+      "rate_pct": 13.8
+    }
+  ],
+  "by_overtime": [
+    {
+      "group": "Yes",
+      "employees": 416,
+      "leavers": 127,
+      "rate_pct": 30.5
+    },
+    {
+      "group": "No",
+      "employees": 1054,
+      "leavers": 110,
+      "rate_pct": 10.4
+    }
+  ],
+  "by_tenure_band": [
+    {
+      "group": "0-2 yrs",
+      "employees": 342,
+      "leavers": 102,
+      "rate_pct": 29.8
+    },
+    {
+      "group": "3-5 yrs",
+      "employees": 434,
+      "leavers": 60,
+      "rate_pct": 13.8
+    },
+    {
+      "group": "6-10 yrs",
+      "employees": 448,
+      "leavers": 55,
+      "rate_pct": 12.3
+    },
+    {
+      "group": "11+ yrs",
+      "employees": 246,
+      "leavers": 20,
+      "rate_pct": 8.1
+    }
+  ],
+  "by_job_role": [
+    {
+      "group": "Sales Representative",
+      "employees": 83,
+      "leavers": 33,
+      "rate_pct": 39.8
+    },
+    {
+      "group": "Laboratory Technician",
+      "employees": 259,
+      "leavers": 62,
+      "rate_pct": 23.9
+    },
+    {
+      "group": "Human Resources",
+      "employees": 52,
+      "leavers": 12,
+      "rate_pct": 23.1
+    },
+    {
+      "group": "Sales Executive",
+      "employees": 326,
+      "leavers": 57,
+      "rate_pct": 17.5
+    },
+    {
+      "group": "Research Scientist",
+      "employees": 292,
+      "leavers": 47,
+      "rate_pct": 16.1
+    },
+    {
+      "group": "Healthcare Representative",
+      "employees": 131,
+      "leavers": 9,
+      "rate_pct": 6.9
+    },
+    {
+      "group": "Manufacturing Director",
+      "employees": 145,
+      "leavers": 10,
+      "rate_pct": 6.9
+    },
+    {
+      "group": "Manager",
+      "employees": 102,
+      "leavers": 5,
+      "rate_pct": 4.9
+    },
+    {
+      "group": "Research Director",
+      "employees": 80,
+      "leavers": 2,
+      "rate_pct": 2.5
+    }
+  ],
+  "by_income_quartile": [
+    {
+      "group": "Q1 lowest",
+      "employees": 368,
+      "leavers": 108,
+      "rate_pct": 29.3
+    },
+    {
+      "group": "Q2",
+      "employees": 367,
+      "leavers": 52,
+      "rate_pct": 14.2
+    },
+    {
+      "group": "Q3",
+      "employees": 368,
+      "leavers": 39,
+      "rate_pct": 10.6
+    },
+    {
+      "group": "Q4 highest",
+      "employees": 367,
+      "leavers": 38,
+      "rate_pct": 10.4
+    }
+  ],
+  "overtime_x_tenure": [
+    {
+      "tenure_band": "0-2 yrs",
+      "overtime": "No",
+      "employees": 238,
+      "leavers": 49,
+      "rate_pct": 20.6
+    },
+    {
+      "tenure_band": "0-2 yrs",
+      "overtime": "Yes",
+      "employees": 104,
+      "leavers": 53,
+      "rate_pct": 51.0
+    },
+    {
+      "tenure_band": "3-5 yrs",
+      "overtime": "No",
+      "employees": 307,
+      "leavers": 24,
+      "rate_pct": 7.8
+    },
+    {
+      "tenure_band": "3-5 yrs",
+      "overtime": "Yes",
+      "employees": 127,
+      "leavers": 36,
+      "rate_pct": 28.3
+    },
+    {
+      "tenure_band": "6-10 yrs",
+      "overtime": "No",
+      "employees": 328,
+      "leavers": 24,
+      "rate_pct": 7.3
+    },
+    {
+      "tenure_band": "6-10 yrs",
+      "overtime": "Yes",
+      "employees": 120,
+      "leavers": 31,
+      "rate_pct": 25.8
+    },
+    {
+      "tenure_band": "11+ yrs",
+      "overtime": "No",
+      "employees": 181,
+      "leavers": 13,
+      "rate_pct": 7.2
+    },
+    {
+      "tenure_band": "11+ yrs",
+      "overtime": "Yes",
+      "employees": 65,
+      "leavers": 7,
+      "rate_pct": 10.8
+    }
+  ],
+  "sql_checks": {
+    "overall_matches": true,
+    "department_rows_match": true,
+    "overtime_rates_match": true,
+    "tenure_rates_match": true,
+    "job_role_rates_match": true,
+    "income_quartile_rates_match": true
+  }
+}
